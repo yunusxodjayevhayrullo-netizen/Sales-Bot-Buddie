@@ -1,0 +1,18 @@
+packages:
+  "recharts": "Dashboard analytics charts and data visualization"
+  "framer-motion": "Page transitions and micro-interactions"
+  "date-fns": "Human-readable date formatting"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod validation with react-hook-form"
+  "zod": "Schema validation for forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility function to efficiently merge Tailwind CSS classes"
+
+images:
+  - path: "artifacts/sales-dashboard/public/images/logo.png"
+    description: "Minimalist glowing neon geometric logo for a tech-forward clothing brand dashboard on a dark background"
+    aspect_ratio: "1:1"
+
+notes:
+  - API client is pre-generated in @workspace/api-client-react
+  - Utilizing shadcn/ui components available in src/components/ui/
